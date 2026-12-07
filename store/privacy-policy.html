@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WEAVE privacy policy</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0F1A1F);--ink:light-dark(#0F1A1F,#E9F3EF);--mute:light-dark(#4a5a60,#a9b6b2);--line:light-dark(#e3e8e6,#24363e)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:68ch;margin:0 auto;padding:48px 20px 72px}
+h1{font-size:clamp(30px,5vw,40px);line-height:1.1;margin:0 0 8px;display:flex;align-items:center;gap:14px}
+h1::before{content:"";width:28px;height:28px;flex:none;background:#01A75B}
+h2{font-size:20px;margin:36px 0 8px;padding-top:20px;border-top:1px solid var(--line)}
+p,li{margin:0 0 12px}
+ul{padding-left:22px;margin:0 0 12px}
+code{font-size:.88em;overflow-wrap:anywhere}
+main>p:first-of-type{color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<h1>WEAVE privacy policy</h1>
+<p>Effective 7 December 2026.</p>
+<p>WEAVE is a Chrome extension for building, charting and trading pairs and baskets of perpetual futures on Hyperliquid. This policy explains what data WEAVE handles and where it goes.</p>
+<h2>The short version</h2>
+<p>WEAVE has no server, no account, no analytics and no tracking. The developer receives none of your data. Everything WEAVE stores stays in your browser, and the only service it talks to is Hyperliquid.</p>
+<h2>What WEAVE stores on your device</h2>
+<ul>
+<li><strong>Your pairs and baskets</strong>, their versions, and a journal of the orders you placed through WEAVE. These are kept in the extension's IndexedDB.</li>
+<li><strong>Your preferences</strong>: starred markets, pairs and baskets, their list order, which sections are folded, and the toolbar icon's light or dark variant. These are kept in extension storage.</li>
+<li><strong>The public address of the trading key</strong> you authorized, with your wallet address and the date, so the Account tab can show and revoke it.</li>
+</ul>
+<h2>What WEAVE keeps only in memory</h2>
+<p>When you enable trading, WEAVE creates a separate trading key (an "API wallet" in Hyperliquid's terms) and asks your wallet to approve it. The key's private part lives only in the extension's memory, is never written to disk and is never sent anywhere. Chrome can discard that memory at any time; WEAVE then asks you to authorize again.</p>
+<p>WEAVE never asks for your seed phrase or your main wallet's private key.</p>
+<h2>What WEAVE sends, and to whom</h2>
+<p>WEAVE communicates only with Hyperliquid:</p>
+<ul>
+<li><code>api.hyperliquid.xyz</code>, Hyperliquid's public API, to read markets, prices and candles, to read your wallet's positions, orders and fills, and to send the orders and approvals you confirm. As on any blockchain exchange, your wallet address and your trades are public on Hyperliquid.</li>
+<li><code>app.hyperliquid.xyz</code>, the Hyperliquid web app, where WEAVE displays your selected pair or basket on the existing chart, asks your wallet to sign approvals, and loads market logos.</li>
+</ul>
+<p>Hyperliquid's own privacy policy and terms govern what Hyperliquid does with these requests.</p>
+<h2>Fees</h2>
+<p>WEAVE charges a builder fee of 0.033% of the filled value of the market orders it sends. The fee is collected through Hyperliquid's builder-code system and paid to the developer's builder address <code>0x514c71bb087b8c355232627f3992cabc79043eb6</code>. Like every Hyperliquid trade, these fee payments are public on Hyperliquid. The developer sees no other information about you.</p>
+<h2>Exports and links</h2>
+<ul>
+<li><strong>Export recovery JSON</strong> and <strong>Export redacted diagnostics</strong> save a file to your computer. Nothing is uploaded. Neither file contains signing keys.</li>
+<li>The <strong>Follow on X</strong> and <strong>Join Telegram group</strong> links open those sites only when you click them.</li>
+</ul>
+<h2>Sharing and sale</h2>
+<p>The developer does not collect, sell, rent or share your data, and does not use it for advertising, creditworthiness or lending.</p>
+<h2>Deleting your data</h2>
+<p>Remove WEAVE from <code>chrome://extensions</code> to delete everything it stored. Removing the extension does not revoke a trading key on Hyperliquid or close positions: use <strong>Revoke agent</strong> in the Account tab first, and manage your positions on Hyperliquid.</p>
+<h2>Changes</h2>
+<p>Any change to this policy will be published at this address with a new effective date.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: louis@rightclcksaveas.com.</p>
+</main>
+</body>
+</html>

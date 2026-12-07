@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "WEAVE",
+  "version": "0.2.10",
+  "description": "Build and track perpetual pairs and baskets inside Hyperliquid.",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "scripting", "sidePanel"],
+  "host_permissions": ["https://app.hyperliquid.xyz/*", "https://api.hyperliquid.xyz/*"],
+  "background": { "service_worker": "worker.js", "type": "module" },
+  "side_panel": { "default_path": "panel.html" },
+  "icons": { "16": "icons/icon-light-16.png", "32": "icons/icon-light-32.png", "48": "icons/icon-light-48.png", "128": "icons/icon-light-128.png" },
+  "action": { "default_title": "Open WEAVE", "default_icon": { "16": "icons/icon-light-16.png", "32": "icons/icon-light-32.png", "48": "icons/icon-light-48.png" } },
+  "content_scripts": [
+    { "matches": ["https://app.hyperliquid.xyz/*"], "js": ["native-chart.js"], "run_at": "document_start", "world": "MAIN" },
+    { "matches": ["https://app.hyperliquid.xyz/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ],
+  "web_accessible_resources": [{ "resources": ["assets/*", "fonts/*"], "matches": ["https://app.hyperliquid.xyz/*"] }],
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'self'" }
+}

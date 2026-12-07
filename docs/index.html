@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WEAVE</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0F1A1F);--ink:light-dark(#0F1A1F,#E9F3EF);--mute:light-dark(#4a5a60,#a9b6b2);--line:light-dark(#e3e8e6,#24363e)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:68ch;margin:0 auto;padding:48px 20px 72px}
+h1{font-size:clamp(30px,5vw,40px);line-height:1.1;margin:0 0 8px;display:flex;align-items:center;gap:14px}
+h1::before{content:"";width:28px;height:28px;flex:none;background:#01A75B}
+h2{font-size:20px;margin:36px 0 8px;padding-top:20px;border-top:1px solid var(--line)}
+p,li{margin:0 0 12px}
+ul{padding-left:22px;margin:0 0 12px}
+code{font-size:.88em;overflow-wrap:anywhere}
+main>p:first-of-type{color:var(--mute)}
+main img{max-width:100%;height:auto;display:block;margin:28px 0;border:1px solid var(--line)}
+a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<h1>WEAVE</h1>
+<p>Pairs and baskets of perpetual futures, built, charted and traded from Chrome's side panel beside the Hyperliquid web app.</p>
+<img src="screenshot.png" alt="WEAVE's side panel showing the pairs and baskets library" width="1280" height="800">
+<h2>What it does</h2>
+<ul>
+<li>Build pairs and baskets of 2 to 8 perps, native and HIP-3, with longs listed above shorts.</li>
+<li>See a pair or basket's synthetic price on the chart you already use.</li>
+<li>Review the exact orders, then send every leg in one batch or as native TWAPs.</li>
+</ul>
+<h2>Fees</h2>
+<p>WEAVE charges a builder fee of 0.033% of the filled value of the market orders it sends, through Hyperliquid's builder-code system. TWAP orders carry none. Every order review shows the fee.</p>
+<h2>Links</h2>
+<ul>
+<li><a href="privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/mainneat/weave">Source code</a></li>
+<li>Contact: louis@rightclcksaveas.com</li>
+</ul>
+<p>WEAVE is an independent tool. It is not made by, endorsed by or affiliated with Hyperliquid or the Hyper Foundation.</p>
+</main>
+</body>
+</html>
