@@ -93,9 +93,12 @@ The screenshots show the real side panel built from this repository. The wallet,
 
 Tick all three certifications: the data is not sold to third parties, not used or transferred for purposes unrelated to the single purpose, and not used to determine creditworthiness or for lending.
 
-**Privacy policy URL:** the public address of `store/privacy-policy.html` (see below).
+**Privacy policy URL:** https://mainneat.github.io/weave/privacy.html
+
+**Homepage URL:** https://mainneat.github.io/weave/
+
+**Support URL:** https://github.com/mainneat/weave/issues
 
 ## Before you submit
 
-- [ ] Host `store/privacy-policy.html` at a public address.
 - [ ] Distribution: public or unlisted. Unlisted keeps the listing out of search but still gives automatic updates.
